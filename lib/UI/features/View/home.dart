@@ -7,7 +7,6 @@ class home extends StatelessWidget {
   home({super.key});
   final controller = Get.put(home_controller());
 
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
